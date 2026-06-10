@@ -1,0 +1,14 @@
+# ArcChat backend dependencies (llama.cpp build)
+# Python 3.10 - 3.12 recommended
+
+fastapi>=0.111
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-dotenv>=1.0
+
+# Core inference. By default this is a CPU build. For GPU acceleration
+# (Vulkan / CUDA / Metal / ROCm) see the README.
+llama-cpp-python>=0.3.2
+
+# Used by llama-cpp-python's from_pretrained() to download GGUF models
+huggingface-hub>=0.24

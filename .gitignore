@@ -1,0 +1,40 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# ---------- Environment ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Model weights & caches ----------
+*.safetensors
+*.bin
+*.gguf
+*.onnx
+*.pt
+*.pth
+models/
+ov_cache/
+*-ov/
+.cache/
+
+# ---------- Node / Nuxt ----------
+node_modules/
+.nuxt/
+.output/
+.nitro/
+dist/
+*.log
+npm-debug.log*
+
+# ---------- IDE / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
